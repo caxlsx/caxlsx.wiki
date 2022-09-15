@@ -23,3 +23,9 @@ _This FAQ is work in progress. Feel free to add more questions and answers!_
 
 - **How can I create right-to-left documents?**
   * Use `my_worksheet.sheet_view.right_to_left = true` (see [#97](https://github.com/caxlsx/caxlsx/issues/97)).
+
+
+## Formulas
+
+- **Why does my reference to a cell in a different worksheet not work?**
+  * Make sure to use the correct syntax (`=Sheet1!A1`). Eventhough some apps (most notably LibreOffice) may display such references as `=Sheet1.A1` you still need to use the original syntax when creating such formulas in Caxlsx.
