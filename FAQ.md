@@ -16,7 +16,7 @@ _This FAQ is work in progress. Feel free to add more questions and answers!_
   * Between version 2.0.1 and 3.0.1, the gem didn't have a Ruby file with the same name as the gem (i.e. `caxlsx.rb`) which would be loaded when the gem was `require`d. [That file was added for version 3.0.1.](/caxlsx/caxlsx/pull/3) To make this error go away, either update to a more recent version (>= 3.0.1 should be OK) or add a `:require` option to your gemfile line: `gem 'caxlsx', :require => 'axlsx'`
 
 
-## StylingNote This gem has been [merged upstream into caxlsx v3.3.0](https://github.com/caxlsx/caxlsx/blob/master/CHANGELOG.md#v3.3.0)
+## Styling
 
 - **How can I create right-to-left documents?**
   * Use `my_worksheet.sheet_view.right_to_left = true` (see [#97](https://github.com/caxlsx/caxlsx/issues/97)).
